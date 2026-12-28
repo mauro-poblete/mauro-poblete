@@ -1,16 +1,47 @@
-## Hi there 👋
+# Mauro Poblete CE4TQY
 
-<!--
-**mauro-poblete/mauro-poblete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Amateur Radio Operator | CSAL Laboratory | Rancagua, Chile**
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Me
+
+I am an amateur radio operator and technology enthusiast based in Rancagua, Chile.
+
+My interests combine amateur radio communications, electronics, embedded systems, open-source technology and home automation.
+
+I enjoy researching, developing, testing and documenting practical technology projects.
+
+## 📡 Technical Interests
+
+- Amateur Radio and APRS
+- LoRa and ESP32 development
+- Digital Radio Communications
+- Embedded Systems and IoT
+- Home Automation and Security Systems
+- Open-Source Hardware and Software
+- Linux and Network Infrastructure
+
+## 🛠️ Projects
+
+### CE4TQY APRS Laboratory
+Development and experimentation with APRS networks, digital communications, iGate and digipeater systems.
+
+### CSAL ALARM
+An experimental project integrating a DSC PowerSeries PC1832 alarm panel with ESP32 technology, focusing on monitoring, reliability and operational continuity.
+
+### CSAL-WEB
+Development of web-based tools and interfaces for the CSAL technology laboratory.
+
+## 🎯 My Approach
+
+Research first. Design carefully. Test systematically. Document everything.
+
+I believe in reliable, economical and efficient engineering solutions built through continuous learning and collaboration.
+
+---
+
+**Mauro Poblete | CE4TQY**  
+Rancagua, Chile 🇨🇱
+
+*Amateur Radio · Electronics · Technology · CSAL Laboratory*
